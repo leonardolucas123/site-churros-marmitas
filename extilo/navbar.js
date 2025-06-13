@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", function() {
-    fetch('/AAAAA/navbar.html')
+    fetch('/AAAAA/header/navbar.html')
       .then(response => {
          if (!response.ok) {
             throw new Error('Network response was not ok');
