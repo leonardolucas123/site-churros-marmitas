@@ -1,5 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background-color: #fff8f0;
+}
+
 .background {
     background-image: url("../imgs/imagem.jpg");
     background-size: cover;
     background-position: center;
+    min-height: 100vh;
+}
+
+nav, header, main, section, footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #b35400;
+}
+
+@media (max-width: 700px) {
+    nav, header, main, section, footer {
+        padding: 12px;
+    }
 }
